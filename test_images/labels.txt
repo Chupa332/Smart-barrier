@@ -1,0 +1,4 @@
+0 police
+1 med
+2 fire
+3 car
